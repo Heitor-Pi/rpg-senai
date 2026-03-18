@@ -17,9 +17,8 @@ public class Mago extends Personagem{
 
     }
 
-    public void lancarMagia(int ataque, int defesa){
+    public int lancarMagia(){
         System.out.println("Magic!");
-        ataque = ataque + ((ataque * 10)/100);
-        defesa = defesa + ((defesa * 20)/100);
+        return super.atacar() + 15;
     }
 }

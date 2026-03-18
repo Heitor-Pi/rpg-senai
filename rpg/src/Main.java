@@ -3,13 +3,13 @@
 void main() {
     Scanner sc = new Scanner(System.in);
 
-    Personagem arqueiro = new Arqueiro();
+    Personagem arqueiro = new Arqueiro("Robun hood", 85, 10, 5);
     Personagem mago = new Mago("Patolino", 85,10,5);
-    Personagem guerreiro = new Guerreiro();
+    Personagem guerreiro = new Guerreiro("Heitor", 85, 10, 5);
 
     System.out.println(mago.mostrarStatus());
 
-    
+    mago.receberDano(arqueiro.atacar());
 
 
 //    int selecaoCampeao;

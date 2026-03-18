@@ -52,7 +52,7 @@ public abstract class Personagem {
 
     public void receberDano(int dano){
         vida = vida - dano;
-        System.out.println("Sua vida atual é: "+vida);
+        System.out.println("sua vida atual é: " + vida);
     }
 
     public String mostrarStatus(){

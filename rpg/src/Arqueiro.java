@@ -15,8 +15,8 @@ public class Arqueiro extends Personagem{
         defesa = defesa;
     }
 
-    public void disparoPreciso(int ataque){
+    public int disparoPreciso(){
         System.out.println("Twing!Twing!Twing!Twing!Twing!Twing!Twing!");
-        ataque = ataque + ((ataque * 30)/100);
+        return super.atacar() + 10;
     }
 }
